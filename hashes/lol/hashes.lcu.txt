@@ -7600,6 +7600,7 @@ f94e489d5d02a58f plugins/rcp-be-lol-game-data/global/default/assets/characters/a
 3a60f06c96ed8582 plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin19/chromapreview.chromaassetmigration.png
 5fb7be00ad7bb9bc plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin20/aatroxloadscreen_20.jpg
 e37119c71734bd9d plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin20/aatroxloadscreen_20.pie_c_12_6.jpg
+24bccf2726de5129 plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin20/chromapreview.chromaassetmigration.png
 cbb1b9640d855573 plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin21/aatroxloadscreen_21.jpg
 7d6a7d441095ab7f plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin21/aatroxloadscreen_21.pie_c_12_8.jpg
 899fa364a876fc79 plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin21/chromapreview.chromaassetmigration.png
@@ -7648,6 +7649,7 @@ f33a2566a8b3ec42 plugins/rcp-be-lol-game-data/global/default/assets/characters/a
 49e5dc6dcaa60905 plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin38/chromapreview.chromaassetmigration.png
 f2c17e65d105d1fe plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin39/chromapreview.chromaassetmigration.png
 26fe4976e10b3915 plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin40/chromapreview.chromaassetmigration.png
+afd6d7a5557ce7fe plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin41/chromapreview.skins_aatrox_victorious.png
 d216b0a04247a15d plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/hud/icons2d/ahri_charm.dds
 0dfe58768e9a188d plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/hud/icons2d/ahri_charm.png
 d1070c5a97ed5895 plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/hud/icons2d/ahri_foxfire.dds
@@ -7723,6 +7725,7 @@ ee4e8b49b2f5437b plugins/rcp-be-lol-game-data/global/default/assets/characters/a
 4d5e878041da221d plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin103/chromapreview.chroma_ahri_kda.png
 fb7bf6be484cd30d plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin104/chromapreview.chroma_ahri_kda.png
 1569663dca2ade0b plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin105/chromapreview.chroma_ahri_kda.png
+1bef7d979930f70c plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin106/chromapreview.chroma_ahri_spiritblossom.png
 2f6c63391724f043 plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin11/chromapreview.chromaassetmigration.png
 6eb67300c3096a9f plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin12/chromapreview.chromaassetmigration.png
 1e94b8d4d07ca169 plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin13/chromapreview.chromaassetmigration.png
@@ -8762,6 +8765,7 @@ ed4cd5d14ac2e66f plugins/rcp-be-lol-game-data/global/default/assets/characters/a
 df6a68ea857a6e8c plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin62/chromapreview.chroma_anivia_oldgod.png
 9a839cd8248064d8 plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin63/chromapreview.chroma_anivia_oldgod.png
 b92129fdca2ecdae plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin64/chromapreview.chroma_anivia_oldgod.png
+e1e6442fd842da0c plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin65/chromapreview.skins_anivia_victorious.png
 53d96a835f39a6f4 plugins/rcp-be-lol-game-data/global/default/assets/characters/annie/hud/icons2d/annie_e.dds
 94753b4b9bfd846d plugins/rcp-be-lol-game-data/global/default/assets/characters/annie/hud/icons2d/annie_e.png
 556bfbf4065fa2c2 plugins/rcp-be-lol-game-data/global/default/assets/characters/annie/hud/icons2d/annie_passive.dds
@@ -9867,6 +9871,7 @@ ab5023524129f2c7 plugins/rcp-be-lol-game-data/global/default/assets/characters/b
 8b89ee0a9d81a51f plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_tile_76.project_jade.jpg
 ca753069ba5be4d4 plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_uncentered_76.jpg
 038b38eb9f96bde7 plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_uncentered_76.project_jade.jpg
+3ce8442378cad5dc plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin77/chromapreview.skins_blitzcrank_victorious.png
 f5ecfe1ceddde44d plugins/rcp-be-lol-game-data/global/default/assets/characters/brand/hud/icons2d/brande.dds
 56a85700a51ee140 plugins/rcp-be-lol-game-data/global/default/assets/characters/brand/hud/icons2d/brande.png
 9b71e55836aca046 plugins/rcp-be-lol-game-data/global/default/assets/characters/brand/hud/icons2d/brandp.png
@@ -10118,6 +10123,7 @@ a672e6dff06fe171 plugins/rcp-be-lol-game-data/global/default/assets/characters/b
 e0b25d061ae962e4 plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin58/chromapreview.chromaassetmigration.png
 28c973db7c2a47ee plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin59/chromapreview.chromaassetmigration.png
 560c96bc6888fe5d plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin60/chromapreview.chromaassetmigration.png
+e1e639326d1d71bd plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin61/chromapreview.skins_braum_victorious.png
 9df30ebb0ec0a1a1 plugins/rcp-be-lol-game-data/global/default/assets/characters/briar/hud/icons2d/briare.briar.png
 dc1c1ff1b0d2a177 plugins/rcp-be-lol-game-data/global/default/assets/characters/briar/hud/icons2d/briare.png
 d228caade2180f53 plugins/rcp-be-lol-game-data/global/default/assets/characters/briar/hud/icons2d/briarp.briar.png
@@ -10596,6 +10602,7 @@ be48012c24b07fbc plugins/rcp-be-lol-game-data/global/default/assets/characters/c
 85e608d7f1772db3 plugins/rcp-be-lol-game-data/global/default/assets/characters/cassiopeia/skins/skin38/cassiopeialoadscreen_38.skins_cassiopeia_skin38.jpg
 6a4a00e6ab9849aa plugins/rcp-be-lol-game-data/global/default/assets/characters/cassiopeia/skins/skin38/cassiopeialoadscreen_38_le.jpg
 f5962ded54bf6eba plugins/rcp-be-lol-game-data/global/default/assets/characters/cassiopeia/skins/skin38/cassiopeialoadscreen_38_le.skins_cassiopeia_skin38.jpg
+56081143fe04d71b plugins/rcp-be-lol-game-data/global/default/assets/characters/cassiopeia/skins/skin38/chromapreview.chromaassetmigration.png
 65f1f26da951c934 plugins/rcp-be-lol-game-data/global/default/assets/characters/cassiopeia/skins/skin38/images/cassiopeia_splash_centered_38.jpg
 d8c9e2f54e6e9297 plugins/rcp-be-lol-game-data/global/default/assets/characters/cassiopeia/skins/skin38/images/cassiopeia_splash_centered_38.skins_cassiopeia_skin38.jpg
 ac77b51beef413ae plugins/rcp-be-lol-game-data/global/default/assets/characters/cassiopeia/skins/skin38/images/cassiopeia_splash_tile_38.jpg
@@ -10711,12 +10718,27 @@ ea1a4a49273c0987 plugins/rcp-be-lol-game-data/global/default/assets/characters/c
 78eeadc4116acbcf plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/chogathloadscreen_41.skins_chogath_skin41.jpg
 990d7debf929c00f plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/chogathloadscreen_41_le.jpg
 c003fd8f2dffbde4 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/chogathloadscreen_41_le.skins_chogath_skin41.jpg
+887b5d4d8316194f plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/chromapreview.chromaassetmigration.png
 d6ca0a242d53855e plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/images/chogath_splash_centered_41.jpg
 e305cfa24a243c39 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/images/chogath_splash_centered_41.skins_chogath_skin41.jpg
 6868cbdbe0029689 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/images/chogath_splash_tile_41.jpg
 e8ec6fc85bee2550 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/images/chogath_splash_tile_41.skins_chogath_skin41.jpg
 90f817ce28dfb2e4 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/images/chogath_splash_uncentered_41.jpg
 8bb91f039822128a plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin41/images/chogath_splash_uncentered_41.skins_chogath_skin41.jpg
+9f0f1bbdc536f60b plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/chogathloadscreen_50.skins_chogath_skin50.jpg
+8d4b06600b18ba6d plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/chogathloadscreen_50_le.skins_chogath_skin50.jpg
+81db866e90381f21 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/chromapreview.chroma_chogath_twistedtreelinevilemaw.png
+efada479f5116e36 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_centered_50.skins_chogath_skin50.jpg
+2c8cffda2881e964 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_tile_50.skins_chogath_skin50.jpg
+b74dbc451cd6a118 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_uncentered_50.skins_chogath_skin50.jpg
+9b56607818a9807a plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin51/chromapreview.chroma_chogath_twistedtreelinevilemaw.png
+7af3a1e4e28a3105 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin52/chromapreview.chroma_chogath_twistedtreelinevilemaw.png
+4b612b7f11008109 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin53/chromapreview.chroma_chogath_twistedtreelinevilemaw.png
+800e00cc5cb42735 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin54/chromapreview.chroma_chogath_twistedtreelinevilemaw.png
+1c16f69ddd2a0541 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin55/chromapreview.chroma_chogath_twistedtreelinevilemaw.png
+de7fbbae81de1a02 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin56/chromapreview.chroma_chogath_twistedtreelinevilemaw.png
+7e42e677c8f22869 plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin57/chromapreview.chroma_chogath_twistedtreelinevilemaw.png
+b7a3ac871c7803da plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin58/chromapreview.chroma_chogath_twistedtreelinevilemaw.png
 bb66980b4d7585d6 plugins/rcp-be-lol-game-data/global/default/assets/characters/corki/hud/icons2d/corki_gatlinggun.dds
 c1cf6dc11984334f plugins/rcp-be-lol-game-data/global/default/assets/characters/corki/hud/icons2d/corki_gatlinggun.png
 8bfac3414fa3c2db plugins/rcp-be-lol-game-data/global/default/assets/characters/corki/hud/icons2d/corki_missilebarrage.dds
@@ -11410,6 +11432,7 @@ c9df2da301d36f33 plugins/rcp-be-lol-game-data/global/default/assets/characters/d
 b7ed91191e9a9da1 plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin75/chromapreview.chromaassetmigration.png
 3cbe64c8038e560e plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin76/chromapreview.chromaassetmigration.png
 73383fc52f59df2a plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin77/chromapreview.chromaassetmigration.png
+be41c8bafb8ac792 plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin78/chromapreview.skins_draven_victorious.png
 d1934aee20f6ffd7 plugins/rcp-be-lol-game-data/global/default/assets/characters/drmundo/hud/icons2d/drmundo_e.dds
 b57ec6334a2a5e16 plugins/rcp-be-lol-game-data/global/default/assets/characters/drmundo/hud/icons2d/drmundo_e.dr_mundo_vgu.png
 275146af484e6aca plugins/rcp-be-lol-game-data/global/default/assets/characters/drmundo/hud/icons2d/drmundo_e.png
@@ -11773,6 +11796,7 @@ c00b9eea96796220 plugins/rcp-be-lol-game-data/global/default/assets/characters/e
 2f82735cef856e36 plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin34/images/elise_splash_uncentered_34.skins_elise_care_skin34.jpg
 884b59c0d09590df plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin34/images/elise_splash_uncentered_34.skins_elise_skin34.jpg
 d55d3c36ca8df7f8 plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin35/chromapreview.chromaassetmigration.png
+dede8a9f993e870c plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin36/chromapreview.skins_elise_victorious.png
 e776ed2409a729f6 plugins/rcp-be-lol-game-data/global/default/assets/characters/elisespider/skins/skin24/images/elisespider_splash_uncentered_24.jpg
 70af2d56ed5d8c9e plugins/rcp-be-lol-game-data/global/default/assets/characters/elisespiderling/skins/skin24/images/elisespiderling_splash_uncentered_24.jpg
 5f231dc8f6331d52 plugins/rcp-be-lol-game-data/global/default/assets/characters/evelynn/hud/icons2d/evelynn_e1.dds
@@ -12416,6 +12440,7 @@ aaa3fe7b8cb118f8 plugins/rcp-be-lol-game-data/global/default/assets/characters/f
 7fce2572530513a7 plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin108/chromapreview.chromaassetmigration.png
 cd016991b5fefe3c plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin109/chromapreview.chroma_fiora_poetry.png
 e75bd3fe1b087d2f plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin11/chromapreview.chromaassetmigration.png
+d6224eb1f14e6817 plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin110/chromapreview.skins_fiora_victorious.png
 74a25f09b7a8a693 plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin12/chromapreview.chromaassetmigration.png
 13a27479e82a2aed plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin13/chromapreview.chromaassetmigration.png
 df9b27f2ac1c286d plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin14/chromapreview.chromaassetmigration.png
@@ -13472,6 +13497,7 @@ cd9aa201b32b8577 plugins/rcp-be-lol-game-data/global/default/assets/characters/g
 a3b454ff83abfed7 plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin52/chromapreview.chromaassetmigration.png
 d3d714d63d8c2035 plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin53/chromapreview.chromaassetmigration.png
 b54f0227dd0b1afb plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin54/chromapreview.chromaassetmigration.png
+69710904c0e79a7c plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin56/chromapreview.skins_graves_victorious.png
 765e66e2160c9c41 plugins/rcp-be-lol-game-data/global/default/assets/characters/gwen/hud/icons2d/gwen_e.gwen.png
 21c68607d1dfd008 plugins/rcp-be-lol-game-data/global/default/assets/characters/gwen/hud/icons2d/gwen_e.png
 377536a8d0065643 plugins/rcp-be-lol-game-data/global/default/assets/characters/gwen/hud/icons2d/gwen_passive.gwen.png
@@ -15490,6 +15516,7 @@ f1460b562fd4d52d plugins/rcp-be-lol-game-data/global/default/assets/characters/j
 d59f2d93db27f307 plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_fizz/skins/base/images/jade_fizz_splash_tile_0.project_jade_16_19.jpg
 7d5c8f82bd126bad plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_fizz/skins/base/images/jade_fizz_splash_uncentered_0.project_jade_16_19.jpg
 2aeb0d2ac56f1492 plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_fizz/skins/base/jade_fizzloadscreen.project_jade_16_19.jpg
+12fbb17484e91564 plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_fizz/skins/skin00/chromapreview.project_jade_16_19.png
 612dc1d7587fc2d3 plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_fizz/skins/skin02/images/jade_fizz_splash_centered_2.project_jade_16_19.jpg
 085f1a9ae1dda66f plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_fizz/skins/skin02/images/jade_fizz_splash_tile_2.project_jade_16_19.jpg
 4bdd9c79c25553f3 plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_fizz/skins/skin02/images/jade_fizz_splash_uncentered_2.project_jade_16_19.jpg
@@ -19511,6 +19538,7 @@ eeac824dc0279973 plugins/rcp-be-lol-game-data/global/default/assets/characters/j
 cc736de1904b4d35 plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin72/chromapreview.chroma_janna_coven.png
 1444a951cf3e2272 plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin73/chromapreview.chroma_janna_coven.png
 fc37fdbaf6dbf6f1 plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin74/chromapreview.chroma_janna_poetry.png
+263814fe5f646961 plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin75/chromapreview.skins_janna_victorious.png
 f607fb7e6265ffdb plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/hud/icons2d/jarvaniv_cataclysm.dds
 76752b21092f82f1 plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/hud/icons2d/jarvaniv_cataclysm.png
 254e08ef3b026888 plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/hud/icons2d/jarvaniv_demacianstandard.dds
@@ -19671,6 +19699,7 @@ ec0c18803a7b99c3 plugins/rcp-be-lol-game-data/global/default/assets/characters/j
 d1f51813b7ae43e4 plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin54/jarvanivloadscreen_54_le.skins_jarvaniv_skin54.jpg
 41237f0f88100394 plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin55/chromapreview.chromaassetmigration.png
 e302ad149bddfa00 plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin56/chromapreview.chromaassetmigration.png
+7e99fe1f86abf64d plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin57/chromapreview.skins_jarvaniv_victorious.png
 f7a631d5a1e7f31c plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/hud/icons2d/armsmaster_coupdegrace.dds
 5e6f876bc6e008df plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/hud/icons2d/armsmaster_coupdegrace.png
 c1f0954a4c0456a8 plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/hud/icons2d/armsmaster_disarm.dds
@@ -20020,6 +20049,7 @@ c3e8368521795079 plugins/rcp-be-lol-game-data/global/default/assets/characters/j
 63632597cf9ba6e7 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin04/jhinloadscreen_4.jpg
 6a7d257230a74ec3 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin04/jhinloadscreen_4.png
 f0a3424bf3c9b10d plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin04/jhinloadscreen_4_le.jpg
+0c491acfb058049e plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin05/chromapreview.chromaassetmigration.png
 bfe214a94f24b0b6 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin05/images/jhin_splash_centered_5.jpg
 c08a33661b5b4143 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin05/images/jhin_splash_tile_5.jpg
 e43953b6a8ee173e plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin05/images/jhin_splash_uncentered_5.jpg
@@ -20083,6 +20113,7 @@ dc696f09aaf41c93 plugins/rcp-be-lol-game-data/global/default/assets/characters/j
 4a5c05ff55a56ef8 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin36/jhinloadscreen_36.pie_c_13_15.jpg
 2ecd0676ba1ce812 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin36/jhinloadscreen_36_le.jpg
 ae7e7dab8709ff6f plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin36/jhinloadscreen_36_le.pie_c_13_15.jpg
+2f30eded769ac03c plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/chromapreview.chromaassetmigration.png
 63abe9d39ec5d447 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/images/jhin_splash_centered_37.jpg
 9fdedea2c243ff85 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/images/jhin_splash_tile_37.jpg
 059c502b1f2735e5 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/images/jhin_splash_uncentered_37.jpg
@@ -20090,6 +20121,16 @@ dcc1b802a9d1338e plugins/rcp-be-lol-game-data/global/default/assets/characters/j
 e0eb8b00ca0d210e plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/jhinloadscreen_37.pie_c_13_17.jpg
 02bb8646e91dace9 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/jhinloadscreen_37_le.jpg
 fb9dcb5d0ab844c4 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/jhinloadscreen_37_le.pie_c_13_17.jpg
+1e6f0417356c4047 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/skinfeaturespreview/jhine_preview.png
+5c79ebd51b88ed11 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/skinfeaturespreview/jhine_preview.webm
+908deb824e36293a plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/skinfeaturespreview/jhinpassive_preview.png
+858ae942d97cc2c6 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/skinfeaturespreview/jhinpassive_preview.webm
+4df2e2952af4af9b plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/skinfeaturespreview/jhinq_preview.png
+f9ad5b505b1eb18c plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/skinfeaturespreview/jhinq_preview.webm
+7a5320cbcd95ed56 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/skinfeaturespreview/jhinr_preview.png
+d3088c01ef44b8d2 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/skinfeaturespreview/jhinr_preview.webm
+0334534be4f3badd plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/skinfeaturespreview/jhinw_preview.png
+cf8bde10b1dfa263 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin37/skinfeaturespreview/jhinw_preview.webm
 638b15400c187efb plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin38/chromapreview.chromaassetmigration.png
 cae200dab2c8dc8d plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin39/chromapreview.chromaassetmigration.png
 79cf287a23979089 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin40/chromapreview.chromaassetmigration.png
@@ -20116,6 +20157,7 @@ ad04ad610b595470 plugins/rcp-be-lol-game-data/global/default/assets/characters/j
 6976cdbfdcfff65a plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin51/chromapreview.chromaassetmigration.png
 61eb16e633f06bd5 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin52/chromapreview.chromaassetmigration.png
 0f10c4053ac1f201 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin53/chromapreview.chromaassetmigration.png
+92a1fe0a8e4b6831 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin55/chromapreview.chromaassetmigration.png
 a96b457bd19ce0e0 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin55/images/jhin_splash_centered_55.jpg
 a924b5ac0f7f1d8e plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin55/images/jhin_splash_centered_55.skins_jhin_skin55.jpg
 2019e7e4f472c9d8 plugins/rcp-be-lol-game-data/global/default/assets/characters/jhin/skins/skin55/images/jhin_splash_tile_55.jpg
@@ -22089,6 +22131,7 @@ faf5a7e9e5de2067 plugins/rcp-be-lol-game-data/global/default/assets/characters/k
 bbcbe5ce7de1d2f4 plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin65/kogmawloadscreen_65.skins_kogmaw_skin65.jpg
 e21fea09fb3cb647 plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin65/kogmawloadscreen_65_le.skins_kogmaw_skin65.jpg
 1fa20c8461c9a4a7 plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin66/chromapreview.chroma_kogmaw_classic.png
+4f94a2a40ba5f884 plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin67/chromapreview.skins_kogmaw_victorious.png
 f8eb139771c41d54 plugins/rcp-be-lol-game-data/global/default/assets/characters/ksante/hud/icons2d/icons_ksante_e.png
 49fb7024fb3024fa plugins/rcp-be-lol-game-data/global/default/assets/characters/ksante/hud/icons2d/icons_ksante_p.png
 0c8fdfd91a8daf0a plugins/rcp-be-lol-game-data/global/default/assets/characters/ksante/hud/icons2d/icons_ksante_q1.png
@@ -23315,6 +23358,7 @@ adc8319742934ebc plugins/rcp-be-lol-game-data/global/default/assets/characters/l
 907949c3f1679e61 plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin72/skinfeaturespreview/lucianr_preview.webm
 a66c43abedeecf87 plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin72/skinfeaturespreview/lucianw_preview.png
 8b2455a04a814ea1 plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin72/skinfeaturespreview/lucianw_preview.webm
+d29ed6e5207e808f plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin73/chromapreview.skins_lucian_victorious.png
 ae7ebad4ff58b2e6 plugins/rcp-be-lol-game-data/global/default/assets/characters/lulu/hud/icons2d/lulu_commandpix.dds
 860e322d983acb6f plugins/rcp-be-lol-game-data/global/default/assets/characters/lulu/hud/icons2d/lulu_commandpix.png
 43f71e07fdb8537d plugins/rcp-be-lol-game-data/global/default/assets/characters/lulu/hud/icons2d/lulu_giantgrowth.dds
@@ -24072,6 +24116,7 @@ cca435d66a2a93c8 plugins/rcp-be-lol-game-data/global/default/assets/characters/m
 df9cbc60d1450afc plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin35/maokailoadscreen_35.skins_maokai_skin35.jpg
 507553aef8acc1d0 plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin35/maokailoadscreen_35_le.jpg
 55f093aa44dc5ae4 plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin35/maokailoadscreen_35_le.skins_maokai_skin35.jpg
+8c3c83cae2bf57e7 plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin37/chromapreview.skins_maokai_victorious.png
 ef092e26e94651b9 plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/hud/icons2d/masteryi_e1.dds
 0b2310a96af117dc plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/hud/icons2d/masteryi_e1.png
 3939b5dc31392b40 plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/hud/icons2d/masteryi_passive1.png
@@ -24167,6 +24212,7 @@ b8f1919024a1001f plugins/rcp-be-lol-game-data/global/default/assets/characters/m
 729c3c009bcd8549 plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin116/skinsfeaturespreview/masteryi_q.png
 af18d31dd72d497e plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin116/skinsfeaturespreview/masteryi_r.png
 a23b9794347870de plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin116/skinsfeaturespreview/masteryi_w.png
+f2803dce764627d5 plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin117/chromapreview.skins_masteryi_victorious.png
 82f79cbfdd52c3f4 plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin12/chromapreview.chromaassetmigration.png
 25ce747dab9b113c plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin13/chromapreview.chromaassetmigration.png
 bb6d7709a5cf9cd2 plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin14/chromapreview.chromaassetmigration.png
@@ -25134,6 +25180,7 @@ e1f72837736b6c84 plugins/rcp-be-lol-game-data/global/default/assets/characters/m
 42515594b6af0111 plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin81/morganaloadscreen_81_le.skins_morgana_skin81.jpg
 2e204eec6f328789 plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin82/chromapreview.chromaassetmigration.png
 1a6c4ab5bceb965b plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin83/chromapreview.chroma_morgana_coven.png
+290174bbb4d5501c plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin85/chromapreview.skins_morgana_victorious.png
 3cbf2d0d67c3fd91 plugins/rcp-be-lol-game-data/global/default/assets/characters/naafiri/hud/icons2d/icons_naafiri_e.naafiri.png
 b6ea940f76a8ab45 plugins/rcp-be-lol-game-data/global/default/assets/characters/naafiri/hud/icons2d/icons_naafiri_e.png
 b15bebd64c74949b plugins/rcp-be-lol-game-data/global/default/assets/characters/naafiri/hud/icons2d/icons_naafiri_p.naafiri.png
@@ -26020,6 +26067,20 @@ f8d3d0cf0ba136ab plugins/rcp-be-lol-game-data/global/default/assets/characters/n
 3529334641386c5f plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin27/chromapreview.chromaassetmigration.png
 b8da64af8b9013d7 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin28/chromapreview.chromaassetmigration.png
 0e99b34c5bf085b5 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin29/chromapreview.chromaassetmigration.png
+c5a18f5eed86d831 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/chromapreview.chroma_nilah_darkcosmic.png
+5763d6c659c76bfd plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/images/nilah_splash_centered_30.skins_nilah_skin30.jpg
+42cf1eec49e87c1b plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/images/nilah_splash_tile_30.skins_nilah_skin30.jpg
+31b44e97089954b3 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/images/nilah_splash_uncentered_30.skins_nilah_skin30.jpg
+44157c8e20acdd18 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/nilahloadscreen_30.skins_nilah_skin30.jpg
+c3648a2bf9355249 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/nilahloadscreen_30_le.skins_nilah_skin30.jpg
+791853d655d92036 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin31/chromapreview.chroma_nilah_darkcosmic.png
+6e6263debae6c3a9 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin32/chromapreview.chroma_nilah_darkcosmic.png
+89c7cbf9383a41e9 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin33/chromapreview.chroma_nilah_darkcosmic.png
+a4ad46943565d047 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin34/chromapreview.chroma_nilah_darkcosmic.png
+6b92c1745003cf0b plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin35/chromapreview.chroma_nilah_darkcosmic.png
+c7c8834a01617651 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin36/chromapreview.chroma_nilah_darkcosmic.png
+6b76fbfcc3c565f3 plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin37/chromapreview.chroma_nilah_darkcosmic.png
+3452a55f034e806f plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin38/chromapreview.chroma_nilah_darkcosmic.png
 e6670899c98cbcd8 plugins/rcp-be-lol-game-data/global/default/assets/characters/nocturne/hud/icons2d/nocturne_duskbringer.png
 a878def9d0e9ce30 plugins/rcp-be-lol-game-data/global/default/assets/characters/nocturne/hud/icons2d/nocturne_paranoia.dds
 dcc4d24aaee4adeb plugins/rcp-be-lol-game-data/global/default/assets/characters/nocturne/hud/icons2d/nocturne_paranoia.png
@@ -26501,6 +26562,7 @@ e559149aa4a9f286 plugins/rcp-be-lol-game-data/global/default/assets/characters/o
 7978e86935afbcc7 plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin40/ui/orianna_skin40_loadscreen_augments_border_starter.png
 4ea3afd226f464d7 plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin41/chromapreview.chroma_orianna_hall.png
 f24f234e8af7ca6a plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin42/chromapreview.chroma_orianna_risenlegend.png
+9bceb11b6b7e09bf plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin43/chromapreview.skins_orianna_victorious.png
 148a28389b6fa4d4 plugins/rcp-be-lol-game-data/global/default/assets/characters/ornn/hud/icons2d/ornne.dds
 b7431c2963c6fbb0 plugins/rcp-be-lol-game-data/global/default/assets/characters/ornn/hud/icons2d/ornne.png
 ac4b40d545f6027f plugins/rcp-be-lol-game-data/global/default/assets/characters/ornn/hud/icons2d/ornnp.png
@@ -27995,6 +28057,7 @@ d8e9b489c4374e29 plugins/rcp-be-lol-game-data/global/default/assets/characters/r
 e051f810e5feebfa plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin56/chromapreview.chromaassetmigration.png
 e3758f6656e8c42c plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin57/chromapreview.chromaassetmigration.png
 b01823bd715dc4b6 plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin58/chromapreview.chromaassetmigration.png
+6c538547a38048da plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin59/chromapreview.skins_rengar_victorious.png
 59e533851210aab2 plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/hud/icons2d/rivenbladeoftheexile.dds
 0e9833bb51af1c4f plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/hud/icons2d/rivenbladeoftheexile.png
 1f1183a83ddae16f plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/hud/icons2d/rivenbrokenwings.png
@@ -28020,6 +28083,7 @@ fc66eae287c8e600 plugins/rcp-be-lol-game-data/global/default/assets/characters/r
 e0cc3e4424f70035 plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin03/images/riven_splash_tile_3.jpg
 2206478739501beb plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin03/images/riven_splash_uncentered_3.jpg
 5cab7b28e8cf1b12 plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin03/rivenloadscreen_3.jpg
+ec761f41d4e17051 plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin04/chromapreview.chromaassetmigration.png
 f313da5fb1792f5b plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin04/images/riven_splash_centered_4.jpg
 84753d5c24f655c2 plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin04/images/riven_splash_tile_4.jpg
 d9858e5c34cfebf6 plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin04/images/riven_splash_uncentered_4.jpg
@@ -28178,6 +28242,7 @@ f4fd631072087b90 plugins/rcp-be-lol-game-data/global/default/assets/characters/r
 c33a705c7974bd0a plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin80/chromapreview.chroma_riven_victorious.png
 081e1c71d69e7472 plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin81/chromapreview.chroma_riven_victorious.png
 94695fa95ead02dd plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin82/chromapreview.chroma_riven_victorious.png
+e0e149a6c64ce60c plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin83/chromapreview.skins_riven_victorious.png
 52fa36434b684cdb plugins/rcp-be-lol-game-data/global/default/assets/characters/ruby_amumu/hud/icons2d/ruby_amumu_e.png
 f03b88e1b7705604 plugins/rcp-be-lol-game-data/global/default/assets/characters/ruby_amumu/hud/icons2d/ruby_amumu_e.ruby.png
 86bb2507ca9f71bb plugins/rcp-be-lol-game-data/global/default/assets/characters/ruby_amumu/hud/icons2d/ruby_amumu_passive.png
@@ -28944,6 +29009,7 @@ e715810bafa7965f plugins/rcp-be-lol-game-data/global/default/assets/characters/s
 41eaa1fdce87d2d2 plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin54/chromapreview.chromaassetmigration.png
 5ca63a789746ef4f plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin55/chromapreview.chromaassetmigration.png
 9b441e0e36e2d8ad plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin56/chromapreview.chromaassetmigration.png
+142c3b8aa6c600a0 plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin57/chromapreview.skins_sejuani_victorious.png
 7abcd50f1c05177b plugins/rcp-be-lol-game-data/global/default/assets/characters/senna/hud/icons2d/senna_e.png
 5064aef2f6ac285b plugins/rcp-be-lol-game-data/global/default/assets/characters/senna/hud/icons2d/senna_e.senna.png
 ffa81701660c5646 plugins/rcp-be-lol-game-data/global/default/assets/characters/senna/hud/icons2d/senna_passive.png
@@ -30401,6 +30467,7 @@ de17357c30495a81 plugins/rcp-be-lol-game-data/global/default/assets/characters/s
 8ba5cd0df383bc50 plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin78/chromapreview.chromaassetmigration.png
 d0935f585ba0d82d plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin79/chromapreview.chromaassetmigration.png
 80c4a40201f66736 plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin80/chromapreview.chromaassetmigration.png
+d6175584e2a128be plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin81/chromapreview.skins_sivir_victorious.png
 66d933597a891582 plugins/rcp-be-lol-game-data/global/default/assets/characters/skarner/hud/icons2d/skarner_e.dds
 402d89e38f20ba91 plugins/rcp-be-lol-game-data/global/default/assets/characters/skarner/hud/icons2d/skarner_e.png
 8d21c7dfbd3c89b8 plugins/rcp-be-lol-game-data/global/default/assets/characters/skarner/hud/icons2d/skarner_passive.png
@@ -30543,6 +30610,13 @@ e6e4cfea5c1b6dba plugins/rcp-be-lol-game-data/global/default/assets/characters/s
 7bf65cdf97897297 plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin17/chromapreview.chromaassetmigration.png
 a280e02af7dfd77c plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin18/chromapreview.chromaassetmigration.png
 24321a910126af9e plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin19/chromapreview.chromaassetmigration.png
+63c950905cfee3da plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/chromapreview.chroma_smolder_darkstar.png
+fa5ae86920dca7ae plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/images/smolder_splash_centered_20.skins_smolder_skin20.jpg
+ad9777d01da95e05 plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/images/smolder_splash_tile_20.skins_smolder_skin20.jpg
+420d6683126971de plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/images/smolder_splash_uncentered_20.skins_smolder_skin20.jpg
+eb91fb5a720e5d4b plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/smolderloadscreen_20.skins_smolder_skin20.jpg
+745f3d766564a22b plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/smolderloadscreen_20_le.skins_smolder_skin20.jpg
+1fb246905b77f0cb plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin21/chromapreview.chroma_smolder_darkstar.png
 f8efa50a81cf7702 plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/hud/icons2d/sona_e.dds
 d03add5dde494625 plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/hud/icons2d/sona_e.png
 e3710d6cd1ddb35b plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/hud/icons2d/sona_passive_charged.png
@@ -30752,6 +30826,7 @@ a2f99558db498efa plugins/rcp-be-lol-game-data/global/default/assets/characters/s
 2feb76801d3e84e7 plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin77/skinfeaturespreview/sonaw_preview.webm
 b49717186628a44e plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin77/sonaloadscreen_77.skins_sona_skin77.jpg
 c500b574caec8007 plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin77/sonaloadscreen_77_le.skins_sona_skin77.jpg
+f98e3ec84d7cff2d plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin78/chromapreview.skins_sona_victorious.png
 d722005994f9a52c plugins/rcp-be-lol-game-data/global/default/assets/characters/soraka/hud/icons2d/soraka_e.dds
 37626c64c2b9529b plugins/rcp-be-lol-game-data/global/default/assets/characters/soraka/hud/icons2d/soraka_e.png
 c3f0ab4e4caafbef plugins/rcp-be-lol-game-data/global/default/assets/characters/soraka/hud/icons2d/soraka_passive.png
@@ -31602,6 +31677,7 @@ e9d13aca3c02737b plugins/rcp-be-lol-game-data/global/default/assets/characters/t
 637e60ad51c23e0a plugins/rcp-be-lol-game-data/global/default/assets/characters/taliyah/skins/skin21/taliyahloadscreen_21_le.pie_c_13_18.jpg
 9f15e396656594c3 plugins/rcp-be-lol-game-data/global/default/assets/characters/taliyah/skins/skin22/chromapreview.chromaassetmigration.png
 10a189c70ee7784a plugins/rcp-be-lol-game-data/global/default/assets/characters/taliyah/skins/skin23/chromapreview.chromaassetmigration.png
+2d4c063e2cc3fae9 plugins/rcp-be-lol-game-data/global/default/assets/characters/taliyah/skins/skin24/chromapreview.chromaassetmigration.png
 35652fd1d028e7da plugins/rcp-be-lol-game-data/global/default/assets/characters/taliyah/skins/skin24/images/taliyah_splash_centered_24.jpg
 3629e4bf7e8c23aa plugins/rcp-be-lol-game-data/global/default/assets/characters/taliyah/skins/skin24/images/taliyah_splash_centered_24.skins_taliyah_skin24.jpg
 e16cee21a2bac9fc plugins/rcp-be-lol-game-data/global/default/assets/characters/taliyah/skins/skin24/images/taliyah_splash_tile_24.jpg
@@ -36854,6 +36930,7 @@ be56a99eaafd5078 plugins/rcp-be-lol-game-data/global/default/assets/characters/t
 0d60c2d4f37e09da plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin44/chromapreview.chromaassetmigration.png
 62936c44dccbc23a plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin45/chromapreview.chromaassetmigration.png
 dd775fbcdc94a6fd plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin46/chromapreview.chromaassetmigration.png
+ab9181077560069b plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin47/chromapreview.skins_tryndamere_victorious.png
 01bb4ab6c1417552 plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/hud/icons2d/cardmaster_fatesgambit.dds
 8cdd7790ee0ccd8a plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/hud/icons2d/cardmaster_fatesgambit.png
 81af8bd4fc8b12f3 plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/hud/icons2d/cardmaster_powercard.png
@@ -36987,6 +37064,7 @@ fa7ec03202847c71 plugins/rcp-be-lol-game-data/global/default/assets/characters/t
 def765aa06c21f69 plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin52/chromapreview.chromaassetmigration.png
 5786400fcde05ea0 plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin53/chromapreview.chromaassetmigration.png
 0c2467cf95ba0c4d plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin54/chromapreview.chromaassetmigration.png
+e482c99f20e724f8 plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin55/chromapreview.skins_twistedfate_victorious.png
 502be29b2334ac1d plugins/rcp-be-lol-game-data/global/default/assets/characters/twitch/hud/icons2d/twitch_e.dds
 b7bd601069a28613 plugins/rcp-be-lol-game-data/global/default/assets/characters/twitch/hud/icons2d/twitch_e.png
 367330222d8e3eac plugins/rcp-be-lol-game-data/global/default/assets/characters/twitch/hud/icons2d/twitch_passive.png
@@ -37682,6 +37760,7 @@ eec178013bd5a5e7 plugins/rcp-be-lol-game-data/global/default/assets/characters/v
 f1f9dd75f8e53336 plugins/rcp-be-lol-game-data/global/default/assets/characters/vayne/skins/skin72/chromapreview.chromaassetmigration.png
 9dd10b9989d7325a plugins/rcp-be-lol-game-data/global/default/assets/characters/vayne/skins/skin73/chromapreview.chromaassetmigration.png
 c2ad3a479792ee96 plugins/rcp-be-lol-game-data/global/default/assets/characters/vayne/skins/skin74/chromapreview.chroma_vayne_sktt1.png
+5af418430fc5df75 plugins/rcp-be-lol-game-data/global/default/assets/characters/vayne/skins/skin75/chromapreview.chroma_vayne_spiritblossom.png
 e70c18a9b76b5137 plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/hud/icons2d/veigar_entropy.png
 c95f83438d1de568 plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/hud/icons2d/veigarbalefulstrike.png
 78ebec818abef794 plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/hud/icons2d/veigardarkmatter.dds
@@ -39756,6 +39835,7 @@ e257eff19d35c344 plugins/rcp-be-lol-game-data/global/default/assets/characters/y
 41c2a1ced806706e plugins/rcp-be-lol-game-data/global/default/assets/characters/yone/skins/skin83/chromapreview.chroma_yone_heartsteel.png
 9ca148ff9aff68c8 plugins/rcp-be-lol-game-data/global/default/assets/characters/yone/skins/skin84/chromapreview.chroma_yone_heartsteel.png
 99262cdd44b4e88d plugins/rcp-be-lol-game-data/global/default/assets/characters/yone/skins/skin85/chromapreview.chroma_yone_heartsteel.png
+b1f79d3c8823784a plugins/rcp-be-lol-game-data/global/default/assets/characters/yone/skins/skin87/chromapreview.chroma_yone_spiritblossom.png
 0de20f8edfddaac5 plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/hud/icons2d/yorick_e.dds
 2367e304bb7d6f6c plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/hud/icons2d/yorick_e.png
 e12f8a0df0f4a394 plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/hud/icons2d/yorick_p.png
@@ -42005,6 +42085,7 @@ e2bf643acd0c9e33 plugins/rcp-be-lol-game-data/global/default/assets/currencies/i
 f0f70a47f4b0a495 plugins/rcp-be-lol-game-data/global/default/assets/currencies/images/mythic-essence-icon.svg
 30a319f052d4753b plugins/rcp-be-lol-game-data/global/default/assets/currencies/images/opal-silver-shield-icon.png
 a364bac4a9202ea0 plugins/rcp-be-lol-game-data/global/default/assets/currencies/images/orange-essence-icon.png
+ed7cd216bcf6af64 plugins/rcp-be-lol-game-data/global/default/assets/currencies/images/rankedtoken.png
 9ca1a4c2cc3f4393 plugins/rcp-be-lol-game-data/global/default/assets/currencies/images/riot-points-icon.svg
 6ac6bc06d127d03e plugins/rcp-be-lol-game-data/global/default/assets/events/2404162024/240416en.ogg
 93334f1637fa1d1c plugins/rcp-be-lol-game-data/global/default/assets/events/2404162024/ar_ae_240416en.ogg
@@ -44554,6 +44635,7 @@ f619e3aa03e21b93 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2
 8de7adf1db43d786 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3090_thoughtbreaker.png
 9532e9d38f5ab97c plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3090_wooglets_witchcap.png
 444b7039539c9d96 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3091_fighter_t3_witsend.png
+c64840cbf2084b5b plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3091_wits_end.png
 1ba8191fe57a491f plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3092_frejlord_eye.png
 357388b06999fd85 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3092_kages_last_breath.png
 f5304a6f06afe1a5 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3092_kages_last_breath.project_jade.png
@@ -44618,6 +44700,7 @@ c53e01aff7500dff plugins/rcp-be-lol-game-data/global/default/assets/items/icons2
 6bec6224269cdcb4 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3139_mercurial_scimitar.png
 63a9b2a3ef8f1065 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3139_mercurial_scimitar.project_jade.png
 6bf07b68cd9878e0 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3140_marksman_t2_quicksilversash.png
+9fdc2680b88b059f plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3141_hextechrevolver.png
 8810d7341d5afe2f plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3142_assassin_t3_youmuusghostblade.pie_c_12_23.png
 997d84f9bb85402f plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3142_assassin_t3_youmuusghostblade.pie_c_12_9.png
 5ec59d0e414dae18 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3142_assassin_t3_youmuusghostblade.png
@@ -44641,6 +44724,8 @@ e8a9362f2d3c986c plugins/rcp-be-lol-game-data/global/default/assets/items/icons2
 e9c6a747f9fc1d95 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3146_hextechgunblade.skins_zoe_skin43.png
 aac57b17ecbdf531 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3147_dusk.png
 1c6e74251501e7c8 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3147_hauntingguise.png
+6410e6258da3765c plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3150_crown_of_spring.png
+a54368d78b92f0ee plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3151_gravesong.png
 1f77618324346035 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3151_liandrys_lament.png
 3efb1c7d0f8bb123 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3151_liandrys_lament.project_jade.png
 0aeb5d58a2e1b00e plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3152_mage_t4_hextechrocketbelt.pie_c_12_23.png
@@ -44744,6 +44829,7 @@ f032a60bf90c83d4 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2
 25fe0d5e611b5a72 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3290_wraith_collar_cs.png
 e804ef528207e232 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3301_babyphilo.png
 090ed51bdf717b89 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3302_terminus.png
+662180d54a565932 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3302_terminus_updated.png
 0c137778ad1bab6d plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3340_class_t1_wardingtotem.png
 f18350801c5c4fa2 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3341_redtrinket.png
 a4fec228a3ef7613 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/3342_bluetrinket.png
@@ -45110,6 +45196,7 @@ bec89a32933b3c97 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2
 cae9a36d97c33fc3 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/8001_tank_t3_anathemaschains.png
 b41f39532ae2535d plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/8010_bloodletterscurse.png
 43187d3d1349486c plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/8020_tank_t3_abyssalmask.png
+3d70abbe34381ddf plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/9503_fatetaker.png
 30eaedb32abeb010 plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/autoatlas/largeicons/3128_deathfire_grasp.png
 79ccc864af39bb3a plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/autoatlas/smallicons/2003_healthpotion_64px.milkshake_env.png
 912237e6e9b1e8cc plugins/rcp-be-lol-game-data/global/default/assets/items/icons2d/autoatlas/smallicons/2003_healthpotion_64px.milkshake_items_2026.png
@@ -49753,6 +49840,8 @@ e63133fcb1d4e998 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/nex
 450818b8829d0af3 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/nexusfinishers/noxusfinisher/noxusfinisherimage.png
 bf7c54eb679da258 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/nexusfinishers/noxusfinisher/noxusfinishersplash.png
 01ed966175c6479f plugins/rcp-be-lol-game-data/global/default/assets/loadouts/nexusfinishers/noxusfinisher/noxusfinishervideo.webm
+d847880877da0e11 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/nexusfinishers/seasonstartgold/seasonstartgoldsplash.png
+f16fb838b1582d71 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/nexusfinishers/seasonstartgold/seasonstartgoldvideo.webm
 e7b787db98261da2 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/nexusfinishers/spiritblossom/sbfinishervideo.webm
 df1bb086eaa00b65 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/nexusfinishers/spiritblossom/spiritblossomfinishersplash.png
 1d040fd822d47190 plugins/rcp-be-lol-game-data/global/default/assets/loadouts/nexusfinishers/spiritblossom/spiritblossomimage.png
@@ -60845,6 +60934,7 @@ ee5c4187b0aa0237 plugins/rcp-be-lol-game-data/global/default/assets/loot/compani
 4a624d538a07d35e plugins/rcp-be-lol-game-data/global/default/assets/loot/cosmic_2023_capsule.png
 ef821ba91e8785dc plugins/rcp-be-lol-game-data/global/default/assets/loot/cosmic_2023_grab_bag.png
 4f3097006110eced plugins/rcp-be-lol-game-data/global/default/assets/loot/cosmic_2023_skin_permanent.png
+e548b54454ed41bc plugins/rcp-be-lol-game-data/global/default/assets/loot/cosmic_chaos_mystery_skin.png
 497c102dce9b6afd plugins/rcp-be-lol-game-data/global/default/assets/loot/coven2021_ahri_border.png
 1122e543ecf8da9c plugins/rcp-be-lol-game-data/global/default/assets/loot/coven2021_ahri_chroma.png
 01fbff4c648928ff plugins/rcp-be-lol-game-data/global/default/assets/loot/coven2021_ashe_border.png
@@ -60882,6 +60972,9 @@ b2dc348dd2b5df70 plugins/rcp-be-lol-game-data/global/default/assets/loot/currenc
 5c14a6bc49f11c5d plugins/rcp-be-lol-game-data/global/default/assets/loot/currency_cosmetic.png
 718d2944f63a4dc4 plugins/rcp-be-lol-game-data/global/default/assets/loot/currency_rp_490px.png
 c2bc3f8e10cb6099 plugins/rcp-be-lol-game-data/global/default/assets/loot/darius_border_bundle_loot-490px.png
+ca293683333c7cd2 plugins/rcp-be-lol-game-data/global/default/assets/loot/dark_star_bag.png
+5d27bdf4b958e177 plugins/rcp-be-lol-game-data/global/default/assets/loot/dark_star_orb.png
+591089ec43b98579 plugins/rcp-be-lol-game-data/global/default/assets/loot/dark_star_pack.png
 cf70db66e5f06f9b plugins/rcp-be-lol-game-data/global/default/assets/loot/darkin_orbs_x3_212x212.png
 bb37870d6893fe2c plugins/rcp-be-lol-game-data/global/default/assets/loot/darkstar2024_exclusivepack_bag.png
 dc190f282fe0e3d1 plugins/rcp-be-lol-game-data/global/default/assets/loot/darkstar2024_grab_bag.png
@@ -68076,6 +68169,7 @@ dfcfe9e1628c81bc plugins/rcp-be-lol-game-data/global/default/assets/missions/26_
 230cfd45bfa6fef3 plugins/rcp-be-lol-game-data/global/default/assets/missions/26_21_kiwi_s3_obj_header.png
 a80d655d60ccdc84 plugins/rcp-be-lol-game-data/global/default/assets/missions/26_21_mayhem_bg.png
 b2142cf84a2c2f14 plugins/rcp-be-lol-game-data/global/default/assets/missions/26_23_winter_bg.png
+dedd781f463d6969 plugins/rcp-be-lol-game-data/global/default/assets/missions/27_01_dawn_bg.png
 bbc0b8eba3efce8a plugins/rcp-be-lol-game-data/global/default/assets/missions/5yr_set14_obj_bg.png
 327dba1335ebbf1f plugins/rcp-be-lol-game-data/global/default/assets/missions/7yr_set17_obj_bg.png
 296c20e84b730d58 plugins/rcp-be-lol-game-data/global/default/assets/missions/a-spooky-intermission.png
@@ -69144,6 +69238,7 @@ aaee9b7af1570f64 plugins/rcp-be-lol-game-data/global/default/assets/playertitles
 4306d3030a289885 plugins/rcp-be-lol-game-data/global/default/assets/playertitles/1410_essenceemporium.svg
 bf252bdcbca3c262 plugins/rcp-be-lol-game-data/global/default/assets/playertitles/1411_spiritblossombeyond_title_icon.svg
 c2ec04764eda2676 plugins/rcp-be-lol-game-data/global/default/assets/playertitles/1417_trialsoftwilight_title_icon.svg
+f12a0bd50655ad4a plugins/rcp-be-lol-game-data/global/default/assets/playertitles/1457_gl-icon-gold.svg
 692a6a9726cb31b7 plugins/rcp-be-lol-game-data/global/default/assets/playertitles/animasquad2024_achievementtitle.png
 8a0410ee46cf5eb1 plugins/rcp-be-lol-game-data/global/default/assets/playertitles/classic-icon_gold.svg
 6725bcb82d9a4fce plugins/rcp-be-lol-game-data/global/default/assets/playertitles/doombot2025.svg
@@ -69559,6 +69654,7 @@ b336a15247d09b3f plugins/rcp-be-lol-game-data/global/default/assets/seasons/imag
 ec1ff9eb178dac34 plugins/rcp-be-lol-game-data/global/default/assets/seasons/images/2026_s3a2/season_3_act_2_orb_03_orbs_212x212.png
 825095cde570351e plugins/rcp-be-lol-game-data/global/default/assets/seasons/images/2026_s3a2/sett_bordered_212x212.png
 47dbe93aacb45df4 plugins/rcp-be-lol-game-data/global/default/assets/seasons/images/2026_s3a2/yone_bordered_212x212.png
+dbc0ebd73d7e6c2d plugins/rcp-be-lol-game-data/global/default/assets/seasons/images/2027_s1a1/2027s1a1_passbg_1056x720.png
 808af4b3f2e9c84d plugins/rcp-be-lol-game-data/global/default/assets/seasons/images/bloom/evelynn_card1.png
 28682b19ffefa297 plugins/rcp-be-lol-game-data/global/default/assets/seasons/images/bloom/ivern-card1.png
 d87923bf91bd4e02 plugins/rcp-be-lol-game-data/global/default/assets/seasons/images/bloom/janna_card4.png
@@ -84616,6 +84712,8 @@ af9d6c428b0281ea plugins/rcp-be-lol-game-data/global/default/content/src/leaguec
 de625641441a7635 plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardhero_265.png
 76ab7ff37da3f5b2 plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardhero_266.png
 3778b6918b3753f8 plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardhero_267.png
+292069c19dca621d plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardhero_268.png
+8ddc7c52193d2919 plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardhero_269.png
 7d492a0f47efb65c plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardhero_27.png
 8016b7a3bc4e1119 plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardhero_28.png
 6f5e2f9baef0b4fa plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardhero_29.png
@@ -84882,6 +84980,8 @@ fbbd1bb6f9128520 plugins/rcp-be-lol-game-data/global/default/content/src/leaguec
 dc5849523a944832 plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardheroshadow_265.png
 b77789af26a517ba plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardheroshadow_266.png
 c9d34e916b2d47fc plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardheroshadow_267.png
+7f9e822aba9d2a57 plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardheroshadow_268.png
+061bedeb679e7cde plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardheroshadow_269.png
 87d574331502e3c9 plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardheroshadow_27.png
 78ae5c2a860ac3e7 plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardheroshadow_28.png
 7c6ef7fe39dfa867 plugins/rcp-be-lol-game-data/global/default/content/src/leagueclient/wardskinimages/wardheroshadow_29.png
@@ -106183,27 +106283,33 @@ b2a30094775b88e9 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styl
 3ebac9a9329404bb plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s0_k8437.jpg
 83198c342e6172f8 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s0_k8439.jpg
 bdb20f9005632a36 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s0_k8465.jpg
+ab46ec4659010c43 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s0_k8466.jpg
 be3e10415e57332f plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8000_k0.jpg
 160570e74c2a1a0f plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8000_k8437.jpg
 578c5e31c7cf30d2 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8000_k8439.jpg
 364016140474fccb plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8000_k8465.jpg
+451e4818f7635038 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8000_k8466.jpg
 de25ba8352b3b856 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8100_k0.jpg
 9eec94229062ad0c plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8100_k8437.jpg
 b19dc0f773fd6dc2 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8100_k8439.jpg
 e462c4ea40b966fa plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8100_k8465.jpg
+48f659c317941097 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8100_k8466.jpg
 cdcdc20d2d379743 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8200_k0.jpg
 602739bd3364f41d plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8200_k8437.jpg
 efb015068cdee27d plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8200_k8439.jpg
 66aad15ffaffd683 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8200_k8465.jpg
+da9924f45d61056e plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8200_k8466.jpg
 505caed7a5a167ce plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8300_k0.jpg
 05c8f7be4270a1b1 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8300_k8437.jpg
 b62f52b6d6469ab1 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8300_k8439.jpg
 5fce872e9c83a4d2 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8300_k8465.jpg
+44d56f99b0daa7e7 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/p8400_s8300_k8466.jpg
 ce58f0b29e26f803 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/resolve_icon.svg
 8e7a37096d116c21 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/resolve_icon_16.svg
 5e65a387624a3997 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/revitalize/revitalize.png
 0fbc4b25e8ee7d24 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/secondwind/secondwind.png
 65b64ddb165e077b plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/shieldbash/mirrorshell.png
+5ff0c5909ffaaa6a plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/titanborn/titanborn.png
 a48f4d4af19c66c6 plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/unflinchingresists/unflinching.png
 40280d9b0e50981b plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/veteranaftershock/veteranaftershock.png
 dbc69b75ec258ead plugins/rcp-be-lol-game-data/global/default/v1/perk-images/styles/resolve/veteranaftershock/veteranaftershock_grey.png
@@ -163156,6 +163262,7 @@ ff4b601bd8337573 plugins/rcp-fe-lol-static-assets/global/default/images/country-
 694f048fe246363d plugins/rcp-fe-lol-static-assets/global/default/images/currency/icons/ancient_spark.svg
 1f41844f6526c2fe plugins/rcp-fe-lol-static-assets/global/default/images/currency/icons/moon.svg
 9b3366d7a5505fdd plugins/rcp-fe-lol-static-assets/global/default/images/currency/icons/mythic.svg
+0d8410cf5ceca443 plugins/rcp-fe-lol-static-assets/global/default/images/currency/icons/ranked_timeless_token.png
 fa533b867ec94a66 plugins/rcp-fe-lol-static-assets/global/default/images/currency/icons/rp.svg
 2b5c358f3975c218 plugins/rcp-fe-lol-static-assets/global/default/images/currency/tokens/ancient_spark.svg
 1cff0d6d2c1c6b56 plugins/rcp-fe-lol-static-assets/global/default/images/currency/tokens/capsule.svg
