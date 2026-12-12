@@ -20530,7 +20530,11 @@ c58eba6e1c4dacda assets/characters/ahri/skins/skin104/ahri_skin104_thermal_tx_cm
 e47bc05dfece7804 assets/characters/ahri/skins/skin105/ahri_skin105_tx_cm.tex
 f4e9b945b50ef3f9 assets/characters/ahri/skins/skin105/chromapreview.tex
 e7051ec105bf3d13 assets/characters/ahri/skins/skin105/particles/ahri_skin105_e_heart_a001_1.tex
+16115263720be095 assets/characters/ahri/skins/skin106/ahri_skin106_fox_tx_cm.tex
+50e041c9ec4fe8b8 assets/characters/ahri/skins/skin106/ahri_skin106_midform_tx_cm.tex
 98b6923949231edf assets/characters/ahri/skins/skin106/ahri_skin106_recall_tx_cm.tex
+eb60b6c8cf417ea7 assets/characters/ahri/skins/skin106/ahri_skin106_tail_tx_cm.tex
+ee448bbc91f95a16 assets/characters/ahri/skins/skin106/ahri_skin106_tails_tx_cm.tex
 f0d358065e28c551 assets/characters/ahri/skins/skin106/ahri_skin106_tx_cm.tex
 b2a2383a82dc2785 assets/characters/ahri/skins/skin106/chromapreview.tex
 2d5b865020ff159f assets/characters/ahri/skins/skin11/2x_ahri_skin11_tails_tx_cm.chroma_ahri_popstar.dds
@@ -128538,6 +128542,8 @@ b7a3dee90fb89b30 assets/characters/braum/skins/skin60/particles/braum_skin60_shi
 312e0f9ded2be3b8 assets/characters/braum/skins/skin61/braum_skin61_mask.tex
 9702d8a1f2a9ac2e assets/characters/braum/skins/skin61/braum_skin61_poro_tx_cm.tex
 d567b4c4b55e16b7 assets/characters/braum/skins/skin61/braum_skin61_shield_tx_cm.tex
+96a0279b398b03e1 assets/characters/braum/skins/skin61/braum_skin61_shieldmask_tx_cm.tex
+c41112a139890bbd assets/characters/braum/skins/skin61/braum_skin61_shieldmatcap_tx_cm.tex
 fee9d3754d10cc49 assets/characters/braum/skins/skin61/braum_skin61_tx_cm.tex
 f170d65e04c1167a assets/characters/braum/skins/skin61/chromapreview.tex
 28b411e634a82ea5 assets/characters/braum/skins/skin61/particles/braum_skin61_r_stone_01.tex
@@ -164928,6 +164934,7 @@ dacd8fcda2e57274 assets/characters/chogath/skins/skin50/animations/recall.anm
 c6e1213c4ace67a9 assets/characters/chogath/skins/skin50/chogath_skin50.skn
 914295ac9e8eb0a7 assets/characters/chogath/skins/skin50/chogath_skin50_mask_tx_cm.tex
 1e354a28326b6a10 assets/characters/chogath/skins/skin50/chogath_skin50_recall_tx_cm.tex
+546f17355ae1a120 assets/characters/chogath/skins/skin50/chogath_skin50_scroll_mask_tx_cm.tex
 35cfeb2a6a1ffffe assets/characters/chogath/skins/skin50/chogath_skin50_tx_cm.tex
 d204bf6ddb7c7672 assets/characters/chogath/skins/skin50/chogathloadscreen_50.tex
 96f61269f49c768d assets/characters/chogath/skins/skin50/chogathloadscreen_50_le.tex
